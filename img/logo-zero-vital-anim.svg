@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="839.51" height="549.19" viewBox="0 0 222.12 145.31">
+  <defs>
+    <linearGradient xlink:href="#a" id="e" x1="1165.18" x2="1337.19" y1="519.84" y2="536.89" gradientTransform="translate(-1181.24 -464)" gradientUnits="userSpaceOnUse"/>
+    <linearGradient id="a">
+      <stop offset=".04" stop-color="#eeb015"/>
+      <stop offset=".04" stop-color="#e35757"/>
+    </linearGradient>
+    <linearGradient xlink:href="#b" id="f" x1="1165.18" x2="1341.09" y1="519.84" y2="532.14" gradientTransform="translate(-1181.24 -464)" gradientUnits="userSpaceOnUse"/>
+    <linearGradient id="b">
+      <stop offset=".28" stop-color="#eeb015"/>
+      <stop offset=".28" stop-color="#e35757"/>
+    </linearGradient>
+    <linearGradient xlink:href="#c" id="g" x1="1165.18" x2="1342.03" y1="519.84" y2="519.61" gradientTransform="translate(-1181.24 -464)" gradientUnits="userSpaceOnUse"/>
+    <linearGradient id="c">
+      <stop offset=".67" stop-color="#eeb015"/>
+      <stop offset=".67" stop-color="#e35757"/>
+    </linearGradient>
+    <linearGradient xlink:href="#d" id="h" x1="1165.18" x2="1342.32" y1="519.84" y2="519.57" gradientTransform="translate(-1181.24 -464)" gradientUnits="userSpaceOnUse"/>
+    <linearGradient id="d">
+      <stop offset=".97" stop-color="#eeb015"/>
+      <stop offset=".97" stop-color="#e35757"/>
+    </linearGradient>
+  </defs>
+  <g paint-order="stroke markers fill">
+    <path stroke="#000" stroke-linecap="square" stroke-width="7.79" d="m52.57 20.27.76 12.98 13.1-.84-.14-3.29 6.62-.37.16 3.27-19.04 11.03 1.24 19.54 32.81-2.05-.77-12.98-13.09.82.15 3.29-6.61.38-.22-3.3 19.09-11-1.24-19.56ZM88.73 17.97l32.82-2.14.61 9.76-19.68 1.24.41 6.58 19.74-1.22.61 9.7-19.7 1.26.4 6.57 19.77-1.25.62 9.71-32.83 2.13zM157.78 13.53l-32.84 2.07 2.74 42.34 13.07-.77-1.01-16.35 6.64-.38 1.07 16.27 13.09-.84-1.07-16.28-5.25-4.58 4.58-5.2zm-12.51 10.64.4 6.47-6.52.39-.4-6.49z"/>
+    <path stroke="#000" stroke-linecap="square" stroke-width="7.79" d="m187.45 11.18-32.84 2.07 2.74 42.34 32.84-2.08zm-12.57 10.64 1.48 22.77-6.48.38-1.47-22.76zM52.1 70.17l-1.93 19.26h168.05V59.47z"/>
+    <path stroke="#000" stroke-linecap="square" stroke-width="6.46" d="m44.46 38.07-32.96.04 6.53 54.53h20.81zm-26.44 60.7-1.84 18.18H41l-2.17-18.19z" transform-origin="center">
+      <animateTransform
+        attributeName="transform"
+        type="rotate"
+        from="-2"
+        to="2"
+        dur="100ms"
+        begin="600ms"
+        repeatCount="1"
+      />
+      <animateTransform
+        attributeName="transform"
+        type="rotate"
+        from="-2"
+        to="2"
+        dur="100ms"
+        begin="1200ms"
+        repeatCount="1"
+      />
+      <animateTransform
+        attributeName="transform"
+        type="rotate"
+        from="-2"
+        to="2"
+        dur="100ms"
+        begin="1800ms"
+        repeatCount="4"
+      />
+    </path>
+    <path stroke="#000" stroke-linecap="square" stroke-width="7.79" d="M52.49 96.47h12.48v24.83l3.16 3.12 3.16-3.12.01-24.83h12.45v27.89l-15.6 15.47-15.65-15.47ZM87.56 136.76h12.42V96.47H87.56ZM103.75 96.47v9.26h8.83v31.03h12.46v-31.02h9.39v-9.27zM138.2 96.47v40.3h12.48v-15.51h6.33v15.5h12.42v-40.3Zm12.5 9.32h6.22v6.2h-6.23zM173.2 96.47h11.9v31.03h6.3v-6.2h12.48v15.46H173.2z"/>
+    <path fill="#fff" stroke="#000" stroke-linecap="square" stroke-width="7.88" d="m45.51 13.23.77 12.98 13.1-.84-.15-3.3 6.62-.37.16 3.28-19.04 11.03 1.24 19.54 32.81-2.06-.76-12.98-13.1.83.16 3.28-6.62.39-.22-3.3 19.09-11-1.24-19.57zM81.67 10.93l32.82-2.14.62 9.76-19.7 1.24.43 6.58 19.73-1.23.61 9.7-19.7 1.26.4 6.58 19.77-1.25.62 9.71-32.83 2.12zM150.72 6.49l-32.84 2.06 2.74 42.35 13.07-.78-1-16.35 6.63-.38 1.07 16.28 13.09-.84-1.07-16.29-5.24-4.58 4.57-5.2zm-12.51 10.63.4 6.48-6.52.38-.4-6.48zM186.95 4.18l-32.84 2.07 2.74 42.34 32.83-2.08zm-12.57 10.64 1.48 22.77-6.48.38-1.47-22.76z">
+      <animateTransform
+        attributeName="transform"
+        type="translate"
+        from="-2 -4"
+        to="2 4"
+        dur="100ms"
+        begin="600ms"
+        repeatCount="2"
+      />
+    </path>
+    <path fill="#e35757" stroke="#000" stroke-linecap="square" stroke-width="7.88" d="m45.04 63.13-1.93 19.26h168.06V52.43Z"/>
+<!--
+    <path fill="url(#e)" d="m-9.99 57.84-1.93 19.26h168.05V47.14Z" transform="translate(55.03 5.3)">
+      <animate
+        attributeName="opacity"
+        values="1;0"
+        dur="150ms"
+        begin="2400ms"
+        repeatCount="2"
+        fill="freeze"
+      />
+    </path>
+-->
+
+    <path fill="url(#f)" d="m-9.99 57.84-1.93 19.25h168.05V47.15Z" transform="translate(55.03 5.3)">
+      <animate
+        attributeName="opacity"
+        values="1;0"
+        dur="150ms"
+        begin="1800ms"
+        repeatCount="2"
+        fill="freeze"
+      />
+    </path>
+    <path fill="url(#g)" d="m-9.99 57.84-1.93 19.25h168.05V47.15Z" transform="translate(55.03 5.3)">
+      <animate
+        attributeName="opacity"
+        values="1;0"
+        dur="150ms"
+        begin="1200ms"
+        repeatCount="2"
+        fill="freeze"
+      />
+    </path>
+    <path fill="url(#h)" d="m-9.99 57.84-1.93 19.25h168.05V47.15z" transform="translate(55.03 5.3)">
+      <animate
+        attributeName="opacity"
+        values="1;0"
+        dur="150ms"
+        begin="600ms"
+        repeatCount="2"
+        fill="freeze"
+      />
+    </path>
+
+    <path fill="#eeb015" stroke="#000" stroke-linecap="square" stroke-width="7.88" d="m37.4 31.03-32.96.04 6.53 54.53h20.81zM10.97 91.72 9.12 109.9h24.82l-2.16-18.18z"
+    transform-origin="center">
+      <animate
+        attributeName="stroke"
+        values="#e35757;#000;#eeb015;#000"
+        dur="100ms"
+        begin="600ms"
+        repeatCount="1"
+        fill="freeze"
+      />
+      <animateTransform
+        attributeName="transform"
+        type="rotate"
+        from="-2"
+        to="2"
+        dur="100ms"
+        begin="600ms"
+        repeatCount="1"
+      />
+
+      <animate
+        attributeName="stroke"
+        values="#e35757;#000;#eeb015;#000"
+        dur="100ms"
+        begin="1200ms"
+        repeatCount="1"
+        fill="freeze"
+      />
+      <animateTransform
+        attributeName="transform"
+        type="rotate"
+        from="-2"
+        to="2"
+        dur="100ms"
+        begin="1200ms"
+        repeatCount="1"
+      />
+
+      <animate
+        attributeName="stroke"
+        values="#e35757;#000;#eeb015;#000"
+        dur="100ms"
+        begin="1800ms"
+        repeatCount="1"
+        fill="freeze"
+      />
+      <animateTransform
+        attributeName="transform"
+        type="rotate"
+        from="-2"
+        to="2"
+        dur="100ms"
+        begin="1800ms"
+        repeatCount="4"
+      />
+    </path>
+    <path fill="#e35757" stroke="#000" stroke-linecap="square" stroke-width="7.88" d="M45.43 89.42h12.49v24.84l3.15 3.11 3.16-3.11.01-24.84 12.45.01v27.88l-15.6 15.48-15.64-15.47zM96.7 89.42v9.27h8.82v31.03h12.46V98.69h9.39v-9.27zM80.5 129.71h12.43V89.44H80.5z">
+      <animateTransform
+        attributeName="transform"
+        type="translate"
+        from="-2 -4"
+        to="2 4"
+        dur="100ms"
+        begin="1200ms"
+        repeatCount="2"
+      />
+    </path>
+    <path fill="#eeb015" stroke="#000" stroke-linecap="square" stroke-width="7.88" d="m131.15 89.43-.01 40.3h12.48V114.2h6.33v15.5h12.42V89.44Zm12.49 9.32h6.23v6.2h-6.23zM166.14 89.42h11.9v31.03h6.3v-6.19h12.49v15.46h-30.68z">
+      <animateTransform
+        attributeName="transform"
+        type="translate"
+        from="-2 -4"
+        to="2 4"
+        dur="100ms"
+        begin="1800ms"
+        repeatCount="2"
+      />
+    </path>
+  </g>
+</svg>
+

@@ -69,7 +69,7 @@ fetchEvents().then((events) => {
 
     // if the event has not taken place yet and we have a flyer,
     // show a button to activate a dialog with the flyer image and alt text
-    if (diffInDays <= 0 && event.flyer) {
+    if (diffInDays <= 0 && event.flyer && LinkCheck(`./flyer/${event.flyer.img}`)) {
       const id = `${event.date}-flyer`
 
       const flyer = document.createElement("div")
@@ -125,3 +125,13 @@ fetchEvents().then((events) => {
     eventsSection.remove()
   }
 })
+
+// Source - https://stackoverflow.com/a/21477063
+// Posted by Jess Stone
+// Retrieved 2026-12-27, License - CC BY-SA 3.0
+function LinkCheck(url) {
+  var http = new XMLHttpRequest()
+  http.open("HEAD", url, false)
+  http.send()
+  return http.status != 404
+}
